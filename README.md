@@ -1,6 +1,5 @@
 # RayTracer
-a software ray tracer
-The project: 
+a software ray tracer project: 
 - is written in C++ using the provided framework and setup created with CMake. 
 - contains the following features: 
 o ray-primitive intersection tests for implicit spheres, implicit planes and triangles. 
